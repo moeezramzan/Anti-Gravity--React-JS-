@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  /* Light Theme Variables */
+  --bg-gradient: linear-gradient(135deg, hsl(230, 40%, 96%), hsl(270, 40%, 92%));
+  --calc-bg: rgba(255, 255, 255, 0.7);
+  --calc-border: rgba(255, 255, 255, 0.4);
+  
+  --text-primary: hsl(230, 25%, 12%);
+  --text-secondary: hsl(230, 15%, 45%);
+  --text-muted: hsl(230, 10%, 65%);
+  
+  --key-num-bg: hsl(0, 0%, 100%);
+  --key-num-color: hsl(230, 25%, 15%);
+  --key-num-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+  
+  --key-op-bg: hsl(260, 85%, 96%);
+  --key-op-color: hsl(260, 85%, 55%);
+  --key-op-shadow: 0 4px 8px rgba(109, 40, 217, 0.05);
+  
+  --key-fn-bg: hsl(210, 40%, 93%);
+  --key-fn-color: hsl(210, 80%, 35%);
+  --key-fn-shadow: 0 4px 8px rgba(0, 0, 0, 0.03);
+  
+  --key-equals-bg: linear-gradient(135deg, hsl(260, 85%, 62%), hsl(280, 85%, 57%));
+  --key-equals-color: hsl(0, 0%, 100%);
+  --key-equals-shadow: 0 8px 16px rgba(109, 40, 217, 0.2);
+  
+  --shadow-calc: 0 30px 60px rgba(0, 0, 0, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.8);
+  --glass-glow: rgba(255, 255, 255, 0.5);
+  --accent-glow: hsla(260, 85%, 60%, 0.15);
+  
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --transition-normal: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-fast: all 0.15s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  /* Dark Theme Variables */
+  --bg-gradient: linear-gradient(135deg, hsl(230, 25%, 8%), hsl(270, 25%, 11%));
+  --calc-bg: rgba(22, 22, 29, 0.7);
+  --calc-border: rgba(255, 255, 255, 0.05);
+  
+  --text-primary: hsl(0, 0%, 98%);
+  --text-secondary: hsl(230, 15%, 70%);
+  --text-muted: hsl(230, 10%, 45%);
+  
+  --key-num-bg: hsl(230, 14%, 18%);
+  --key-num-color: hsl(0, 0%, 93%);
+  --key-num-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  
+  --key-op-bg: hsl(260, 30%, 20%);
+  --key-op-color: hsl(260, 85%, 75%);
+  --key-op-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  
+  --key-fn-bg: hsl(210, 20%, 22%);
+  --key-fn-color: hsl(210, 80%, 75%);
+  --key-fn-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  
+  --key-equals-bg: linear-gradient(135deg, hsl(260, 85%, 65%), hsl(280, 85%, 60%));
+  --key-equals-color: hsl(0, 0%, 100%);
+  --key-equals-shadow: 0 8px 20px rgba(109, 40, 217, 0.35);
+  
+  --shadow-calc: 0 30px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0px rgba(255, 255, 255, 0.07);
+  --glass-glow: rgba(255, 255, 255, 0.03);
+  --accent-glow: hsla(260, 85%, 60%, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  transition: var(--transition-normal);
+  transition-property: background, color;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--calc-border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
